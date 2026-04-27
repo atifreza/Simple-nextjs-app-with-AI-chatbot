@@ -1,0 +1,13 @@
+{
+  "name": "business-painpoint-explorer",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "client"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w client",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client"
+  }
+}
